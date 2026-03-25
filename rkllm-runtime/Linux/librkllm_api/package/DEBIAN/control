@@ -1,0 +1,8 @@
+Package: violoop-rkllm
+Version: 1.2.3
+Architecture: arm64
+Maintainer: Alex <alexliu@zcdigitalsglobal.com>
+Description: Rockchip RKLLM Runtime Library
+ Prebuilt libraries and headers for Rockchip NPU LLM inference
+ platform (rkllm-runtime). Provides the RKLLM C/C++ API for
+ deploying large language models on RK3588/RK3576/RK3562/RV1126B.

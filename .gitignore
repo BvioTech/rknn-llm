@@ -1,0 +1,6 @@
+# Deb packages
+*.deb
+
+# Staged package contents
+rkllm-runtime/Linux/librkllm_api/package/*
+!rkllm-runtime/Linux/librkllm_api/package/DEBIAN
